@@ -11,4 +11,7 @@ COPY app/ .
 
 EXPOSE "8000"
 
+RUN useradd --uid 418 --create-home appuser
+USER 418
+
 CMD ["python", "app.py"]

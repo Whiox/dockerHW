@@ -2,6 +2,9 @@
 services:
   app:
     build: .
+    read_only: true
+    mem_limit: 256m
+    cpus: 1.0
     env_file:
       - .env
     ports:
